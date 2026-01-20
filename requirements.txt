@@ -1,8 +1,9 @@
-# V2 Dependencies - Scalable RAG Architecture
-# Run: pip install -r requirements.txt
+# V2 Dependencies - Hybrid RAG Architecture
+# Install: pip install -r requirements.txt
 
 openai
 pandas
 python-dotenv
 rank-bm25
 numpy
+requests
